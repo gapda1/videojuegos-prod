@@ -15,3 +15,6 @@ results.txt
 bd.py
 crudMysqlPython_V2_PyMysql.py
 api_tests.http
+.env
+.env.*
+clave_temporal.txt

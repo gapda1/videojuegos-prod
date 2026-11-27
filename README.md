@@ -1,5 +1,3 @@
-
-
 \# Proyecto Flask - Videojuegos
 
 
@@ -65,4 +63,150 @@ Cobertura inicial registrada: 85.71%.
 \- Codecov
 
 
+
+\## Despliegue en producción con Docker
+
+
+
+Actividad U4-A4: Despliegue de Producción del Mini-Sistema de Videojuegos.
+
+
+
+La aplicación utiliza Flask, Gunicorn, MySQL y Docker Compose.
+
+
+
+\### Requisitos
+
+
+
+\- Docker Desktop.
+
+\- Docker Compose.
+
+\- Git.
+
+
+
+\### Variables de entorno
+
+
+
+Crear un archivo .env en la raíz del proyecto con la siguiente variable:
+
+
+
+```env
+
+FLASK\_SECRET\_KEY=tu\_clave\_secreta
+
+```
+
+
+
+La variable DATABASE\_URL se configura mediante docker-compose.yml y permite conectar Flask con MySQL.
+
+
+
+El archivo .env no debe publicarse en GitHub.
+
+
+
+\### Iniciar la aplicación
+
+
+
+Ejecutar desde la carpeta del proyecto:
+
+
+
+```bash
+
+docker compose up -d --build
+
+```
+
+
+
+Abrir en el navegador:
+
+
+
+http://localhost
+
+
+
+\### Verificar los contenedores
+
+
+
+```bash
+
+docker compose ps
+
+```
+
+
+
+\### Consultar los registros
+
+
+
+```bash
+
+docker compose logs
+
+```
+
+
+
+\### Detener la aplicación
+
+
+
+```bash
+
+docker compose down
+
+```
+
+
+
+\### Funcionalidades
+
+
+
+\- Registro de usuarios.
+
+\- Inicio y cierre de sesión.
+
+\- Listado de videojuegos.
+
+\- Creación de videojuegos.
+
+\- Edición de videojuegos.
+
+\- Eliminación de videojuegos.
+
+\- Persistencia de datos mediante MySQL.
+
+
+
+\### Evidencias del despliegue
+
+
+
+\#### Contenedores en ejecución
+
+
+
+!\[Docker Compose](evidencias/docker.png)
+
+
+
+\#### Aplicación funcionando en localhost
+
+
+
+!\[Sistema de videojuegos](evidencias/videojuegos.png)
 
